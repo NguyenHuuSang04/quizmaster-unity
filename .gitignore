@@ -1,0 +1,38 @@
+# --- Unity Default Ignores ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+
+# --- IDE & OS Ignores ---
+.vscode/
+.vs/
+.gradle/
+.DS_Store
+*.swp
+*.thumbs.db
+*.desktop
+
+# --- Unity Generated Project Files ---
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svntmp
+
+# --- Asset Store Packages ---
+# Thường thì không nên ignore Assets, nhưng nếu bạn dùng các pack lớn 
+# có thể ignore và cài lại sau. Dưới đây là ví dụ:
+# /[Aa]ssets/AssetStorePackages/
+
+# --- Crashlytics & Logs ---
+sysinfo.txt
+crashlytics-build.properties
